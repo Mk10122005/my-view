@@ -1,2 +1,2 @@
-# my-view
-this is my first git reposit0ry .
+# MY VIEW
+This is my first git reposit0ry .
