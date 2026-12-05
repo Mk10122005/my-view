@@ -1,4 +1,4 @@
 # MY VIEW
-This is my first git reposit0ry .
+This is my first git repository .
 <BR>
 AUTHOR - MANISH KUMAR
